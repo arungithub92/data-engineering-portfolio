@@ -1,13 +1,19 @@
-__pycache__/
-*.py[cod]
+# Python environments
 .venv/
+.venv-linux/
 venv/
-.env
-.env.*
-!.env.example
-.DS_Store
-.pytest_cache/
-logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated data and Spark outputs
+data/
+spark-warehouse/
+metastore_db/
+
+# Logs
 *.log
-data/output/
-lakehouse/
+
+# IDE
+.vscode/
