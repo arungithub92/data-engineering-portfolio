@@ -1,1 +1,2 @@
-pyspark==3.5.3\npytest>=8,<9\n
+pyspark==3.5.3
+pytest>=8,<9

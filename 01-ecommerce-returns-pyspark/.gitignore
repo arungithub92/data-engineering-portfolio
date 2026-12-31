@@ -1,0 +1,19 @@
+# Python environments
+.venv/
+.venv-linux/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated data and Spark outputs
+data/
+spark-warehouse/
+metastore_db/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
